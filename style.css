@@ -3,9 +3,9 @@
    Farbcodes findest du z. B. mit "color picker" bei Google.
    ========================================================== */
 :root {
-  --bg-main:     #bfe0e0;   /* Grundfarbe des Hintergrunds (Türkis) */
-  --bg-stripe-1: rgba(240, 130, 175, 0.40);  /* rosa Karo-Streifen */
-  --bg-stripe-2: rgba(70, 150, 165, 0.35);   /* türkise Karo-Streifen */
+  --bg-main:     #ccff00;   /* Grundfarbe des Hintergrunds (Lime Green) */
+  --bg-stripe-1: rgb(255, 167, 204);  /* rosa Karo-Streifen */
+  --bg-stripe-2: rgb(152, 150, 254);   /* türkise Karo-Streifen */
 
   --box-bg:      #fdf3f8;   /* Hintergrund der Boxen */
   --post-bg:     #e8b9d1;   /* Hintergrund des Blogbeitrags */
@@ -33,10 +33,23 @@ body {
      Die Zahlen (20px / 60px usw.) steuern Breite und Abstand.
      EIGENES HINTERGRUNDBILD? Dann ersetze alles hier durch:
      background: url('images/hintergrund.jpg');   */
-  background-color: var(--bg-main);
-  background-image:
-    repeating-linear-gradient(0deg,  var(--bg-stripe-1) 0 20px, transparent 20px 60px),
-    repeating-linear-gradient(90deg, var(--bg-stripe-2) 0 30px, transparent 30px 80px);
+ background-color: var(--bg-main);
+ background-image:
+  /* DÜNNE horizontale Linie (alle 60px, 2px dick, weiß) */
+  repeating-linear-gradient(0deg,
+    transparent 0 40px,
+    rgb(255, 253, 185) 40px 42px,
+    transparent 42px 60px),
+
+  /* DÜNNE vertikale Linie (alle 80px, 2px dick, weiß) */
+  repeating-linear-gradient(90deg,
+    transparent 0 55px,
+    rgb(248, 70, 138) 55px 57px,
+    transparent 57px 80px),
+
+  /* DICKE Streifen wie vorher */
+  repeating-linear-gradient(0deg,  var(--bg-stripe-1) 0 20px, transparent 20px 60px),
+  repeating-linear-gradient(90deg, var(--bg-stripe-2) 0 30px, transparent 30px 80px);
 }
 
 a { color: var(--accent); }
