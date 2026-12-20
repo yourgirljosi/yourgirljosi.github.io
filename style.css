@@ -7,10 +7,10 @@
   --bg-stripe-1: rgb(255, 167, 204);  /* rosa Karo-Streifen */
   --bg-stripe-2: rgb(152, 150, 254);   /* türkise Karo-Streifen */
 
-  --box-bg:      #838f58;   /* Hintergrund der Boxen (Matcha) */
-  --post-bg:     #461312;   /* Hintergrund des Blogbeitrags */
+  --box-bg:      #9ca871;   /* Hintergrund der Boxen (Matcha) */
+  --post-bg:     #9ca871;   /* Hintergrund des Blogbeitrags */
   --pink:        #f58fbd;   /* kräftiges Pink */
-  --text:        #b9bcbd;   /* Textfarbe */
+  --text:        #1e1e1c;   /* Textfarbe */
   --accent:      #d6578f;   /* Links & Highlights */
 
   /* Schriftarten (müssen zum <link> im HTML passen) */
