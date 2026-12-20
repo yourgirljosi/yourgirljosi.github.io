@@ -3,7 +3,7 @@
    Farbcodes findest du z. B. mit "color picker" bei Google.
    ========================================================== */
 :root {
-  --bg-main:     #ed809dc9;   /* Grundfarbe des Hintergrunds (Lime Green) */
+  --bg-main:     #f9d1d9;   /* Grundfarbe des Hintergrunds (Rosa) */
   --bg-stripe-1: rgb(255, 167, 204);  /* rosa Karo-Streifen */
   --bg-stripe-2: rgb(152, 150, 254);   /* türkise Karo-Streifen */
 
