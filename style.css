@@ -14,7 +14,7 @@
   --accent:      #d6578f;   /* Links & Highlights */
 
   /* Schriftarten (müssen zum <link> im HTML passen) */
-  --font-text:   'Playfair Display', Georgia, serif;
+  --font-text:   'JetBrains Mono', variable;
   --font-retro:  'Special Elite', 'Courier New', monospace;
 }
 
