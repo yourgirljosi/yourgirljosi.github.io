@@ -9,9 +9,9 @@
 
   --box-bg:      #9ca871;   /* Hintergrund der Boxen (Matcha) */
   --post-bg:     #9ca871;   /* Hintergrund des Blogbeitrags */
-  --pink:        #f58fbd;   /* kräftiges Pink */
+  --pink:        #ffc5d3;   /* Pink */
   --text:        #1e1e1c;   /* Textfarbe */
-  --accent:      #d6578f;   /* Links & Highlights */
+  --accent:      #ffc5d3;   /* Links & Highlights */
 
   /* Schriftarten (müssen zum <link> im HTML passen) */
   --font-text:   'JetBrains Mono', variable;
