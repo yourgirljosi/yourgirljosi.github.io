@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ✏️ TITEL: Das steht oben im Browser-Tab -->
+  <title>Mein Zimmer im Internet</title>
+
+  <!-- Schriftarten (kostenlos von Google). Neue Fonts: fonts.google.com
+       aussuchen, den <link>-Code hier ersetzen und in style.css den Namen ändern.
+       Tipp für den Retro-Look: "Special Elite", "VT323", "Pacifico", "Caveat" -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Special+Elite&display=swap" rel="stylesheet">
+  
+  <!-- Verbindet dieses HTML mit dem Design -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       STICKER-EBENE
+       Diese Sticker liegen frei auf der Seite, auch über den Boxen.
+       So fügst du eigene hinzu:
+         1. PNG/GIF mit transparentem Hintergrund in den Ordner images/ legen
+         2. Eine neue Zeile kopieren und den Dateinamen ändern
+       top / left = Position (in % oder px), width = Größe,
+       --rot = Drehung (z. B. -15deg oder 20deg)
+       ============================================================ -->
+    <div class="sticker-layer">
+      <!-- Platzhalter mit Emojis. Ersetze sie durch echte Bilder, z. B.:
+           <img class="sticker" src="images/stern.png" style="top:12%; left:3%; width:80px; --rot:-12deg;" alt=""> -->
+      <span class="sticker" style="top:10%; left:2%;  font-size:30px; --rot:-15deg;">🐾</span>
+      <span class="sticker" style="top:45%; left:1%;  font-size:30px; --rot:10deg;">⭐</span>
+      <span class="sticker" style="top:25%; right:2%; font-size:30px; --rot:18deg;">🍓</span>
+      <span class="sticker" style="top:70%; right:3%; font-size:30px; --rot:-8deg;">🧸</span>
+    </div>
+
+  <!-- ============================================================
+       KOPFBEREICH
+       ============================================================ -->
+  <header class="header">
+    <!-- ✏️ BLOGNAME -->
+    <h1 class="site-title">Mein Blog ✧</h1>
+
+    <!-- ✏️ NAVIGATION: Jeder Link ist ein Reiter.
+         Neue Seite? Datei z. B. "tagebuch.html" anlegen (Kopie dieser Datei)
+         und hier verlinken. -->
+    <nav class="tabs">
+      <a href="index.html">Homepage</a>
+      <a href="ueber-mich.html">Über mich</a>
+      <a href="tagebuch.html">Tagebuch</a>
+      <a href="links.html">Links</a>
+    </nav>
+  </header>
+
+  <!-- ============================================================
+       HAUPTBEREICH mit 3 Spalten: links | Mitte | rechts
+       ============================================================ -->
+  <div class="layout">
+
+    <!-- ---------- LINKE SPALTE ---------- -->
+    <aside class="sidebar">
+
+      <h2 class="welcome">Welcome!</h2>
+
+      <!-- ✏️ BILD-BOX: Ersetze den Platzhalter durch ein eigenes Bild:
+           <img src="images/profil.jpg" alt="Profilbild"> -->
+      <div class="box">
+        <img src="images/Me.jpeg" alt="Profilbild">
+        <p class="caption">girlblogging</p>
+      </div>
+
+      <!-- ✏️ ÜBER-MICH-KASTEN -->
+      <div class="box">
+        <h3>About me</h3>
+        <p>Hi, ich bin Josi! 24 Jahre alt und lebe in Berlin mit meiner Hündin Pippa. 
+          Ich habe vor hier meinen eigenen virutellen Raum zu gestalten. Es geht um alles was mich bewegt oder beschäftigt.
+          Egal ob Filme, Musik, Kunst, Mode oder das Internet. Trends die ich cool oder nicht so cool finde und in nächster Zeit 
+          vor allem um mein anstehendes Auslandssemester in Norwegen! Omg ich bin so aufgregt. Im Januar gehts schon los!</p>
+      </div>
+
+      <!-- ✏️ MUSIKPLAYER (nur Optik). Echte Musik: z. B. einen
+           Spotify- oder YouTube-Einbettungscode hier einfügen
+           (beim Teilen auf "Einbetten" klicken). -->
+      <div class="box player">
+        <p class="song">♫ The Smiths – This Charming Man</p>
+        <div class="controls">⏮ ▶ ⏭</div>
+        <div class="bar"><div class="bar-fill"></div></div>
+      </div>
+
+    </aside>
+
+    <!-- ---------- MITTE: BLOGBEITRÄGE ---------- -->
+    <main class="content">
+    
+      <!-- NEUESTER EINTRAG IMMER HIER OBEN EINFÜGEN -->
+      <article class="post">
+        <p class="date">DIENSTAG, 22. DEZEMBER 2026</p>
+        <h2>Ich liebe Ikea</h2>
+        <p>Ich gehe gleich nach meiner ketzten Vorlesung des Jahres mit meinem bf zu IKEA!! 
+        Ich liebe es wirklich da. Bin da nie, weil hinkommen ist ohne Auto irgendwie nervig und man verbringt da so viel 
+        Zeit aber es ist ein absoluter Vibe. </p>
+      </article>
+    
+      <article class="post">
+        <p class="date">SONNTAG, 20. DEZEMBER 2026</p>
+        <h2>Welcome to my Blog</h2>
+
+        <p>Hey guys! ich habe richtig Bock einen nostalgischen Blog zu machen wie ich ihn früher nie hatte!
+          Das hier ist vor allem Braindump und bald dann auch Tagebuch für mein Auslandssemester in Norwegen. Gerade
+          bin ich noch dabei zu überlegen wie die Webseite aussehen soll. Das ändert sich wahrscheinlich ein paar mal in nächster Zeit. 
+          Bussii <p>
+      </article>
+    
+    </main>
+
+    <!-- ---------- RECHTE SPALTE ---------- -->
+    <aside class="sidebar">
+
+      <!-- ✏️ BILD ODER GIF -->
+      <div class="box">
+        <img src="images/Pippa.jpeg" alt="Lieblingsbild">
+        <p class="caption">She is so cute</p>
+      </div>
+
+      <!-- ✏️ NOCH EIN BILD, z. B. eine Schallplatte, Collage, Moodboard -->
+      <div class="box">
+        <div class="img-placeholder tall">Vision Board coming soon</div>
+      </div>
+
+      <!-- ✏️ LINKS ZU FREUNDEN / LIEBLINGSSEITEN -->
+      <div class="box pink">
+        <h3>Links</h3>
+        <ul>
+          <li><a href="#">Lieblingsseite 1</a></li>
+          <li><a href="#">Lieblingsseite 2</a></li>
+        </ul>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ✏️ FUSSZEILE -->
+  <footer class="footer">
+    <p>© 2026 · gemacht mit ♡</p>
+  </footer>
+
+</body>
+</html>
