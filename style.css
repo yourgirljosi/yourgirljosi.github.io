@@ -8,7 +8,7 @@
   --bg-stripe-2: rgb(152, 150, 254);   /* türkise Karo-Streifen */
 
   --box-bg:      #bac67a;   /* Hintergrund der Boxen (Matcha) */
-  --post-bg:     #9ca871;   /* Hintergrund des Blogbeitrags */
+  --post-bg:     #bac67a;   /* Hintergrund des Blogbeitrags */
   --pink:        #db79aa;   /* Pink */
   --text:        #1e1e1c;   /* Textfarbe */
   --accent:      #db79aa;   /* Links & Highlights */
@@ -61,7 +61,7 @@ a { color: var(--accent); }
   font-size: .85rem;
   text-decoration: none;
   color: #fff;
-  background: rgba(60, 60, 60, .55);
+  background: rgba(60, 98, 150, .55);
   padding: 6px 16px;
   border-radius: 8px 8px 0 0;
 }
